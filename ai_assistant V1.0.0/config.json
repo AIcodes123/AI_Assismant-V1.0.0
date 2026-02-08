@@ -1,0 +1,10 @@
+{
+  "context_size": 10,
+  "auto_save": true,
+  "enable_search": true,
+  "enable_image": true,
+  "image_width": 408,
+  "image_height": 408,
+  "theme": "light",
+  "language": "zh"
+}
